@@ -19,7 +19,7 @@ class UnavailableEntityRepairFlow(RepairsFlow):
     """Handler for the repair flow dialogs."""
 
     def __init__(self, issue_id: str, data: dict | None) -> None:
-        self.issue_id = issue_id
+        super().__init__()
         self.data = data or {}
         self.entity_id = self.data.get("entity_id")
         self.device_id = self.data.get("device_id")
